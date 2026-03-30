@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cmd.exe /c \"node --version && npm --version\")",
+      "Bash(cmd.exe /c \"node --version\")",
+      "Bash(cmd.exe /c \"npm --version\")",
+      "Bash(cmd.exe /c \"where npm 2>&1\")",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(cmd.exe /c \"node -v && npm -v\")",
+      "Bash(echo \"exit: $?\")"
+    ]
+  }
+}
